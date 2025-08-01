@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tornado Density Animation</title>
+  <style>
+    body {
+      background-color: #222;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      color: white;
+      font-family: Arial, sans-serif;
+      flex-direction: column;
+    }
+    h1 {
+      margin-bottom: 20px;
+    }
+    img {
+      max-width: 90vw;
+      max-height: 80vh;
+      border: 3px solid white;
+      border-radius: 8px;
+      box-shadow: 0 0 15px rgba(255,255,255,0.4);
+    }
+  </style>
+</head>
+<body>
+  <h1>Tornado Density Moving Average GIF</h1>
+  <img src="tornado_density_moving_avg.gif" alt="Tornado Density Animation" />
+</body>
+</html>
+
+import subprocess
+subprocess.run(["open", "-a", "Opera", "view_gif.html"])
+
